@@ -201,9 +201,6 @@ window.SITE = {
   topics: ["Bertanya materi", "Tugas atau proyek", "Nilai atau remedial", "Izin atau kehadiran", "PKL", "Lainnya"],
   teachers: [
     { name: "Himawan Adi Pradana, S.Pd.", subject: "Teknik Jaringan Komputer dan Telekomunikasi (TJKT)", whatsapp: "", email: "", useOwnerContact: true },
-    { name: "[Nama guru]", subject: "[Mata pelajaran]", whatsapp: "", email: "" },
-    { name: "[Nama guru]", subject: "[Mata pelajaran]", whatsapp: "", email: "" },
-    { name: "[Nama guru]", subject: "[Mata pelajaran]", whatsapp: "", email: "" }
   ],
 
   /* ---------- SERTIFIKAT & PENGHARGAAN ---------- */
