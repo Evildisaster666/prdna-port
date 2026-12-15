@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Himawan Adi Pradana | Portfolio Guru TJKT</title>
+  <meta name="description" content="Portfolio profesional Himawan Adi Pradana, S.Pd., guru TJKT SMK Muhammadiyah 1 Wonosobo: jaringan komputer, fiber optic, IoT, dan teknologi pendidikan.">
+  <meta name="author" content="Himawan Adi Pradana, S.Pd.">
+  <meta name="theme-color" content="#080B14">
+
+  <!-- Open Graph: ganti USERNAME dan NAMA-REPOSITORY (lihat README) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Himawan Adi Pradana | Portfolio Guru TJKT">
+  <meta property="og:description" content="Portfolio profesional Himawan Adi Pradana, S.Pd., guru TJKT SMK Muhammadiyah 1 Wonosobo: jaringan komputer, fiber optic, IoT, dan teknologi pendidikan.">
+  <meta property="og:url" content="https://USERNAME.github.io/NAMA-REPOSITORY/">
+  <meta property="og:image" content="https://USERNAME.github.io/NAMA-REPOSITORY/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+<div id="loader" class="loader" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header id="header" class="header">
+  <nav class="nav wrap" aria-label="Navigasi utama">
+    <a class="brand" href="#home">
+      <span class="logo" data-bind="profile.initials">HAP</span>
+      <span class="brand-name" data-bind="profile.shortName">Himawan Adi Pradana</span>
+    </a>
+    <ul id="navMenu" class="menu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#projects">Projects</a></li><li><a href="#activities">Activities</a></li><li><a href="#guru">Guru Mapel</a></li><li><a href="#contact">Contact</a></li></ul>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="Ganti tema"></button>
+    <button id="navToggle" class="icon-btn nav-toggle" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu"></button>
+  </nav>
+</header>
+<main id="main">
+  <section id="home" class="hero" data-nav="home" aria-labelledby="hero-title">
+    <canvas id="topology" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-title" data-bind="profile.heroTitle">Building Future Through Technology and Education</h1>
+        <p class="roles">
+          <span class="sr-only">Educator, Network Technology Specialist, Technology Enthusiast</span>
+          <span aria-hidden="true"><span id="typing">Educator | Network Technology Specialist | Technology Enthusiast</span><span class="caret"></span></span>
+        </p>
+        <p class="lead" data-bind="profile.heroDescription">Selamat datang di personal portfolio saya.</p>
+        <div class="actions">
+          <a class="btn primary" href="#portfolio">Explore My Portfolio</a>
+          <a class="btn ghost" href="#home" data-cv data-icon="download">Download Curriculum Vitae</a>
+          <a class="btn link" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="frame"><img data-photo src="assets/images/profile/foto-profil.svg" alt="Foto profil" width="640" height="760" fetchpriority="high"></div>
+        <figcaption><strong data-bind="profile.name">Himawan Adi Pradana, S.Pd.</strong><span data-bind="profile.school">SMK Muhammadiyah 1 Wonosobo</span></figcaption>
+      </figure>
+    </div>
+    <svg class="otdr" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+      <path pathLength="1" d="M0 20H40L46 2L54 26L330 38L336 14L345 46L610 57V66L860 74L866 48L876 82L1090 86L1096 58L1108 88H1200"/>
+    </svg>
+    <a class="scroll-down" href="#about" aria-label="Gulir ke bagian About" data-icon="down"></a>
+  </section>
+  <section id="about" class="section" data-nav="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="about-title">ABOUT ME</h2>
+        <p>Pendidik yang menghubungkan teori di kelas dengan praktik nyata.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="frame"><img data-photo src="assets/images/profile/foto-profil.svg" alt="Foto profil" width="640" height="760" loading="lazy"></div>
+          <blockquote data-bind="profile.motto">Faith in Heart, Tech in Hand</blockquote>
+          <p class="muted">Prinsip profesional</p>
+        </div>
+        <div class="reveal">
+          <div id="aboutText" class="prose"></div>
+          <dl id="aboutFacts" class="facts"></dl>
+          <div class="history">
+            <div><h3>Riwayat pendidikan</h3><ul id="eduList"></ul></div>
+            <div><h3>Pengalaman kerja</h3><ul id="expList"></ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="expertise" class="section" data-nav="expertise" aria-labelledby="expertise-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="expertise-title">PROFESSIONAL EXPERTISE</h2>
+        <p>Cakupan kompetensi yang diajarkan dan terus dikembangkan.</p>
+      </div>
+      <div id="expertiseGrid" class="grid three"></div>
+    </div>
+  </section>
+  <section id="portfolio" class="section" data-nav="portfolio" aria-labelledby="portfolio-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="portfolio-title">TEACHING PORTFOLIO</h2>
+        <p>Pilih satu kategori untuk melihat rincian dan dokumentasinya.</p>
+      </div>
+      <div id="teachingGrid" class="grid four"></div>
+    </div>
+  </section>
+  <section id="projects" class="section" data-nav="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projects-title">MY PROJECTS</h2>
+        <p>Proyek teknologi dan pembelajaran. Status dokumentasi tertera pada tiap kartu.</p>
+      </div>
+      <div id="projectFilters" class="filters" role="group" aria-label="Filter kategori proyek"></div>
+      <p id="projectCount" class="sr-only" role="status"></p>
+      <div id="projectGrid" class="grid three"></div>
+    </div>
+  </section>
+  <section id="activities" class="section" data-nav="activities" aria-labelledby="activities-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="activities-title">ACTIVITIES AND DOCUMENTATION</h2>
+        <p>Dokumentasi pembelajaran, karya peserta didik, dan kegiatan profesional.</p>
+      </div>
+      <div id="galleryFilters" class="filters" role="group" aria-label="Filter kategori dokumentasi"></div>
+      <p id="galleryCount" class="sr-only" role="status"></p>
+      <div id="galleryGrid" class="grid three"></div>
+      <div id="galleryMore" class="center"></div>
+    </div>
+  </section>
+  <section id="articles" class="section" data-nav="activities" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="articles-title">ARTICLES AND INSIGHTS</h2>
+        <p>Catatan seputar teknologi dan pendidikan vokasi.</p>
+      </div>
+      <ul id="articleCats" class="tags cats" aria-label="Kategori tulisan"></ul>
+      <div id="articleGrid" class="grid three"></div>
+    </div>
+  </section>
+  <section id="certificates" class="section" data-nav="activities" aria-labelledby="certificates-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="certificates-title">CERTIFICATES AND ACHIEVEMENTS</h2>
+        <p>Sertifikat, penghargaan, dan pengembangan diri. Data akan dilengkapi.</p>
+      </div>
+      <div id="certGrid" class="grid three"></div>
+    </div>
+  </section>
+  <section id="guru" class="section" data-nav="guru" aria-labelledby="guru-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guru-title">HUBUNGI GURU MAPEL</h2>
+        <p>Khusus siswa: pilih guru dan kirim pertanyaan dengan cepat.</p>
+      </div>
+      <p id="teacherNote" class="muted"></p>
+      <div class="guru-grid">
+        <div id="teacherGrid" class="grid two"></div>
+        <form id="studentForm" class="card form" novalidate>
+          <h3>Kirim pesan ke guru</h3>
+          <label>Nama siswa<input name="sname" autocomplete="name" required></label>
+          <label>Kelas<input name="sclass" placeholder="Contoh: X TJKT 1" required></label>
+          <label>Guru<select id="stTeacher" name="teacher"></select></label>
+          <label>Topik<select id="stTopic" name="topic"></select></label>
+          <label>Pesan<textarea name="smsg" rows="4" required></textarea></label>
+          <div class="actions"><button class="btn primary" type="submit" data-icon="whatsapp">Kirim ke guru</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section" data-nav="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contact-title">CONTACT ME</h2>
+        <p>Terbuka untuk kolaborasi dengan sekolah, DUDI, komunitas teknologi, dan masyarakat.</p>
+      </div>
+      <div class="contact-grid">
+        <ul id="contactList" class="contact-list"></ul>
+        <form id="contactForm" class="card form" novalidate>
+          <label>Nama<input name="name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          <label>Subjek<input name="subject" required></label>
+          <label>Pesan<textarea name="message" rows="5" required></textarea></label>
+          <p id="formNote" class="muted"></p>
+          <div class="actions">
+            <button id="sendBtn" class="btn primary" type="submit">Send Message</button>
+            <button id="waSend" class="btn ghost" type="button" data-icon="whatsapp">Kirim via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name" data-bind="profile.name">Himawan Adi Pradana, S.Pd.</p>
+      <p data-bind="profile.school">SMK Muhammadiyah 1 Wonosobo</p>
+      <p class="motto" data-bind="profile.motto">Faith in Heart, Tech in Hand</p>
+    </div>
+    <nav aria-label="Tautan footer">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#articles">Articles</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#guru">Guru Mapel</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <p class="wrap copyright">&copy; <span data-year>2026</span> <span data-bind="profile.name">Himawan Adi Pradana, S.Pd.</span></p>
+</footer>
+<a id="waFloat" class="wa-float" href="index.html#guru" data-icon="whatsapp"><span>Hubungi guru</span></a>
+<button id="toTop" class="icon-btn to-top" type="button" aria-label="Kembali ke atas" data-icon="up"></button>
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<noscript><p class="config-error">Aktifkan JavaScript untuk menampilkan seluruh isi portfolio.</p></noscript>
+<dialog id="lightbox" class="lightbox" aria-label="Pratinjau gambar">
+  <button type="button" class="icon-btn lb-close" data-close aria-label="Tutup" data-icon="close"></button>
+  <figure><img id="lbImage" src="favicon.svg" alt=""><figcaption id="lbCaption"></figcaption></figure>
+  <button type="button" class="icon-btn lb-prev" id="lbPrev" aria-label="Gambar sebelumnya" data-icon="left"></button>
+  <button type="button" class="icon-btn lb-next" id="lbNext" aria-label="Gambar berikutnya" data-icon="right"></button>
+</dialog>
+<dialog id="infoDialog" class="modal" aria-labelledby="infoTitle">
+  <button type="button" class="icon-btn modal-close" data-close aria-label="Tutup" data-icon="close"></button>
+  <h2 id="infoTitle"></h2>
+  <div id="infoBody"></div>
+</dialog>
+</body>
+</html>

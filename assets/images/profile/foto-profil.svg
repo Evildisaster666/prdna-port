@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16213a"/><stop offset="1" stop-color="#080B14"/></linearGradient></defs>
+<rect width="640" height="760" fill="url(#g)"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="320" y="390" font-size="150" font-weight="700" fill="#00F5FF">HAP</text>
+<text x="320" y="460" font-size="30" fill="#F8FAFC">Foto profil belum diunggah</text>
+<text x="320" y="505" font-size="22" fill="#94A3B8">assets/images/profile/</text></g></svg>
