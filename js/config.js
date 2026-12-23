@@ -20,7 +20,7 @@ window.SITE = {
     initials: "HAP",
     profession: "Guru Program Keahlian Teknik Jaringan Komputer dan Telekomunikasi (TJKT)",
     school: "SMK Muhammadiyah 1 Wonosobo",
-    photo: "assets/images/profile/foto-profil.svg",
+    photo: "E:\SEKOLAH\2. PERSONAL PORTOFOLIO\Assets\Profile Pic.jpeg",
     cv: "",                       // contoh: "assets/docs/CV.pdf"
     motto: "Faith in Heart, Tech in Hand",
 
